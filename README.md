@@ -1,10 +1,10 @@
 # Waybill
 
-[![Website](https://img.shields.io/badge/Website-yorben.me-08090d?style=flat-square&logo=safari)](https://yorben.me)
+[![Website](https://img.shields.io/badge/Website-yorben.me-08090d?style=flat-square&logo=safari)](https://yorben.me/waybill/)
 [![RealityKit Case Study](https://img.shields.io/badge/Case%20Study-Read%20Article-black?style=flat-square&logo=safari)](https://yorben.me/articles/simulating-3d-logistics-dioramas-realitykit.html)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 [![Swift](https://img.shields.io/badge/Swift-5.10%20%7C%206.0-orange?style=flat-square&logo=swift)](https://swift.org)
-[![Platform](https://img.shields.io/badge/Platform-iPadOS%2017%2B-lightgrey?style=flat-square&logo=apple)](https://yorben.me)
+[![Platform](https://img.shields.io/badge/Platform-iPadOS%2017%2B-lightgrey?style=flat-square&logo=apple)](https://yorben.me/waybill/)
 [![Engine](https://img.shields.io/badge/Engine-RealityKit%20%2B%20SwiftUI-success?style=flat-square)](https://developer.apple.com/augmented-reality/realitykit/)
 
 A logistics idle game for iPad, built with Swift, SwiftUI and RealityKit.
@@ -237,3 +237,13 @@ In Xcode: *Product › Scheme › Edit Scheme › Run › Arguments*.
 | `-thumbnail walk -showroom YES` | Animation check: a worker walking a loop, one waving, one standing |
 | `-noPalette YES`, `-noSharpen YES`, `-oldWater YES`, `-stillWater YES` | Compare the old way (one material per part, no sharpening, the per-frame water material, frozen ripples) |
 | `-hudOff Tracker,Ops` | Leave interface parts out (`TopBar`, `Chips`, `Tracker`, `Rush`, `Ops`, `Camera`) for performance tests |
+
+## More apps by Yorben
+
+All free and open source.
+
+- **[Veil](https://github.com/Yvsleyen00941/Veil)**: Focus app for Mac: the whole screen freezes over, except the one or two apps you work in. [Website](https://yorben.me/veil/)
+- **[Rime](https://github.com/Yvsleyen00941/Rime)**: PDF reader for Mac: only the page is left, the rest freezes over. [Website](https://yorben.me/rime/)
+- **[Tape](https://github.com/Yvsleyen00941/Tape)**: Stock ticker in the empty corner beside the Dock. [Website](https://yorben.me/tape/)
+- **[Needle](https://github.com/Yvsleyen00941/Needle)**: What’s playing, in the empty corner beside the Dock. [Website](https://yorben.me/needle/)
+- **[Cockpit](https://github.com/Yvsleyen00941/Cockpit)**: Your day on one screen, for Mac and iPad. [Website](https://yorben.me/cockpit/)
