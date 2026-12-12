@@ -7,7 +7,8 @@
 [![Platform](https://img.shields.io/badge/Platform-iPadOS%2017%2B-lightgrey?style=flat-square&logo=apple)](https://yorben.me/waybill/)
 [![Engine](https://img.shields.io/badge/Engine-RealityKit%20%2B%20SwiftUI-success?style=flat-square)](https://developer.apple.com/augmented-reality/realitykit/)
 
-A logistics idle game for iPad, built with Swift, SwiftUI and RealityKit.
+**Waybill is a free, open-source logistics idle game for iPad**, built with Swift, SwiftUI and RealityKit.
+You grow one loading bay into a network of trucks, ships, trains and rockets, in toy-scale 3D. No ads and nothing to buy.
 Design decisions and research are in [`../Research.md`](../Research.md).
 
 **Status: complete game (v1.0).** Five regions, each a hand-built 3D diorama with its own vehicles and twist:
