@@ -245,6 +245,7 @@ All free, most of them open source.
 
 - **[Frostline](https://github.com/Yvsleyen00941/Frostline)**: Free snow app for Mac and Windows: snow piles up on your windows and a little red plow clears it. [Website](https://yorben.me/frostline/)
 - **[Hup](https://github.com/Yvsleyen00941/Hup)**: Study buddy for Mac and Windows: open TikTok or Shorts while you study and a little guy smashes the tab shut. [Website](https://yorben.me/hup/)
+- **[Ember](https://github.com/Yvsleyen00941/Ember)**: Shows which app is making your computer hot or filling its memory, with a short glow on that app's own window. For Mac and Windows. [Website](https://yorben.me/ember/)
 - **[Selkie](https://github.com/Yvsleyen00941/Selkie)**: Trackpad app for Mac: hold right ⌘ and slide along the edge, and volume rises like a tide, brightness like the sun. [Website](https://yorben.me/selkie/)
 - **[Snow for websites](https://github.com/Yvsleyen00941/frostline-snow)**: Frostline's snow on any website, in one line of code. [Website](https://yorben.me/snow/)
 - **[Veil](https://github.com/Yvsleyen00941/Veil)**: Focus app for Mac: the whole screen freezes over, except the one or two apps you work in. [Website](https://yorben.me/veil/)
